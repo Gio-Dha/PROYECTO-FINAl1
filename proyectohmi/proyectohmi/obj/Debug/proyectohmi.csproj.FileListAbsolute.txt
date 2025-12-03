@@ -1,0 +1,4 @@
+C:\Users\MANUEL\source\repos\proyectohmi\proyectohmi\obj\Debug\proyectohmi.csproj.AssemblyReference.cache
+C:\Users\MANUEL\source\repos\proyectohmi\proyectohmi\obj\Debug\proyectohmi.Properties.Resources.resources
+C:\Users\MANUEL\source\repos\proyectohmi\proyectohmi\obj\Debug\proyectohmi.csproj.GenerateResource.cache
+C:\Users\MANUEL\source\repos\proyectohmi\proyectohmi\obj\Debug\proyectohmi.csproj.CoreCompileInputs.cache
